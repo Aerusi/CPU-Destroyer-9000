@@ -1,0 +1,33 @@
+/target/
+
+sessions/
+models/
+profiles.json
+crash.log
+*.session.json
+
+
+*.wav
+*.m4a
+*.mp3
+*.srt
+!tests/fixtures/*.wav
+*.pdf
+
+# Model files
+*.safetensors
+*.onnx
+*.bin
+*.pt
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.*
+!.gitignore
